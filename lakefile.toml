@@ -1,0 +1,17 @@
+name = "SemaevS3"
+version = "0.1.0"
+keywords = ["math", "elliptic curves", "summation polynomials"]
+defaultTargets = ["SemaevS3"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "SemaevS3"
